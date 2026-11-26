@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+backend/.venv/
+
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+.env
+frontend/.env
+
+# Git metadata and local files
+.git/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
